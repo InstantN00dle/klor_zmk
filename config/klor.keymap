@@ -45,10 +45,10 @@
             key-positions = <25 26 27>;
             bindings = <&ctrl_alt_del>;
         };
-
+/*
         combo_3 {
             key-positions = <13 14 15>;
-            bindings = <&ctrl+shft+esc>;
+            bindings = <&ctrl_shft_esc>;
         };
 
         combo_4 {
@@ -74,7 +74,7 @@
         combo_8 {
             key-positions = <13 14>;
             bindings = <&kp win>;
-        };
+        };     */
     };
 
     macros {
@@ -86,11 +86,11 @@
             tap-ms = <5>;
         };
 
-      //  mac: mac2 {
-        //    compatible = "zmk,behavior-macro";
-          //  #binding-cells = <0>;
-          //  bindings = <&macro_tap &kp ? &kp SPACE>;
-        //};
+        mac: mac2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&macro_tap &kp ? &kp SPACE>;
+        };
     };
 
     keymap {
@@ -104,10 +104,10 @@
         base_layer {
             label = "BASE";
             bindings = <
-                &kp Q         &kp W      &kp E           &kp R    &kp T     &kp Y       &kp U          &kp I        &kp O  &kp P
-                &kp LEFT_ALT  &kp A      &kp S           &kp D    &kp F     &kp G       &kp H          &kp J        &kp K  &kp L  &kp SEMI   &kp SQT
-                &kp LCTRL     &kp Z      &kp X           &kp C    &kp V     &kp B       &kp C_MUTE     &kp C_PP     &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH  &kp LBKT
-                &lt 1 ESC     &kp SPACE  &kp LEFT_SHIFT  &kp TAB  &kp RBKT  &lt 2 C_PP  &kp BACKSPACE  &lt 3 ENTER
+                &kp Q         &kp W      &kp E           &kp R       &kp T                                         &kp Y          &kp U          &kp I        &kp O     &kp P
+  &kp LEFT_ALT  &kp A         &kp S      &kp D           &kp F       &kp G                                         &kp H          &kp J          &kp K        &kp L     &kp SEMI   &kp SQT
+  &kp LCTRL     &kp Z         &kp X      &kp C           &kp V       &kp B           &kp C_MUTE     &kp C_PP       &kp N          &kp M          &kp COMMA    &kp DOT   &kp SLASH  &kp LBKT
+                                         &lt 1 ESC        &kp SPACE  &kp LEFT_SHIFT  &kp TAB        &kp RBKT       &lt 2 C_PP     &kp BACKSPACE  &lt 3 ENTER
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
