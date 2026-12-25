@@ -86,11 +86,11 @@
             tap-ms = <5>;
         };
 
-        mac: mac {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&macro_tap &kp ? &kp SPACE>;
-        };
+      //  mac: mac2 {
+        //    compatible = "zmk,behavior-macro";
+          //  #binding-cells = <0>;
+          //  bindings = <&macro_tap &kp ? &kp SPACE>;
+        //};
     };
 
     keymap {
