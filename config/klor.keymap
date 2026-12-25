@@ -107,7 +107,7 @@
         //  Ctrl      Z       X       C       V       B     Mute      ⏯       N       M       ,       .       /       [
         //                         Esc/L…     ␣       ⇧       ⇥       ]    ⏯/RAI…     ⌫    ⏎/ADJ…
         base_layer {
-            display-name = "BASE";
+            label = "BASE";
             bindings = <
                 &kp Q         &kp W      &kp E           &kp R    &kp T     &kp Y       &kp U          &kp I        &kp O  &kp P
                 &kp LEFT_ALT  &kp A      &kp S           &kp D    &kp F     &kp G       &kp H          &kp J        &kp K  &kp L  &kp SEMI   &kp SQT
@@ -123,7 +123,7 @@
         //    ▽       ⏯     Vol−    Vol+    Mute   ctrl_…     ▽       ▽      F1      F2      F3      F4      F5      F12
         //                            ▽       ▽       ▽       ▽       ▽    mo AD…     ▽       ▽
         lower_layer {
-            display-name = "LOWER";
+            label = "LOWER";
             bindings = <
                 &kp HOME  &kp UP    &kp END            &kp PAGE_UP   &kp INSERT     &trans         &trans  &trans  &trans  &trans
                 &kp DEL   &kp LEFT  &kp DOWN           &kp RIGHT     &kp PAGE_DOWN  &kp K_CALC     &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11
@@ -139,7 +139,7 @@
         //  PrtSc     +       -       *       /       =       ▽       ▽       1       2       3       4       5       =
         //                         mo AD…     ▽       ▽       ▽       +       ▽       ▽       ,
         raise_layer {
-            display-name = "RAISE";
+            label = "RAISE";
             bindings = <
                 &kp EXCL         &kp AT    &kp HASH   &kp DLLR  &kp PRCNT  &kp CARET  &kp AMPS  &kp STAR   &kp LPAR  &kp RPAR
                 &kp CAPSLOCK     &kp N1    &kp N2     &kp N3    &kp N4     &kp N5     &kp N6    &kp N7     &kp N8    &kp N9    &kp N0  &kp MINUS
@@ -155,7 +155,7 @@
         //    ▽       ▽       ▽       ▽       ▽       ▽       ▽       ▽    bt SE…  bt SE…  bt SE…     ▽       ▽       ▽
         //                            ▽       ▽       ▽       ▽       ▽       ▽       ▽       ▽
         adjust_layer {
-            display-name = "ADJUST";
+            label = "ADJUST";
             bindings = <
                 &trans  &trans  &trans  &trans  &trans  &bt BT_CLR 1  &bt BT_CLR 2   &bt BT_CLR 3   &trans         &trans
                 &trans  &trans  &trans  &trans  &trans  &trans        &bt BT_DISC 1  &bt BT_DISC 2  &bt BT_DISC 3  &trans        &trans        &trans
