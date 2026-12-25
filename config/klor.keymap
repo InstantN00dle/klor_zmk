@@ -41,14 +41,9 @@
             bindings = <&kp ESC>;
         };
 
-        Ctrl+Alt+F4 {
+        Ctrl_Alt_F4 {
             bindings = <&Ctrl_Alt_F4>;
             key-positions = <25 26 27>;
-        };
-
-        Ctrl+Shft+Esc {
-            bindings = <&Ctrl_Shft_Esc>;
-            key-positions = <13 14 15>;
         };
     };
 
@@ -59,13 +54,6 @@
             bindings = <&kp LCTRL &kp LEFT_ALT &kp F4>;
             label = "NEW_MACRO";
             tap-ms = <5>;
-        };
-
-        Ctrl_Shft_Esc: Ctrl_Shft_Esc {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LCTRL &kp LEFT_SHIFT &kp ESCAPE>;
-            label = "CTRL_SHFT_ESC";
         };
     };
 
