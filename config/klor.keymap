@@ -46,35 +46,6 @@
             bindings = <&ctrl_alt_del>;
         };
 
-        combo_3 {
-            key-positions = <13 14 15>;
-            bindings = <&ctrl_shft_esc>;
-        };
-
-        combo_4 {
-            key-positions = <2 3 4>;
-            bindings = <&kp win+l>;
-        };
-
-        combo_5 {
-            key-positions = <12 13 14>;
-            bindings = <&kp win+d>;
-        };
-
-        combo_6 {
-            key-positions = <2 3>;
-            bindings = <&kp win+.>;
-        };
-
-        combo_7 {
-            key-positions = <25 26>;
-            bindings = <&kp win+tab>;
-        };
-
-        combo_8 {
-            key-positions = <13 14>;
-            bindings = <&kp win>;
-        };
     };
 
     macros {
@@ -86,11 +57,6 @@
             tap-ms = <5>;
         };
 
-//        mac2: mac {
-//            compatible = "zmk,behavior-macro";
-//            #binding-cells = <0>;
-//            bindings = <&macro_tap &kp ? &kp SPACE>;
-//        };
     };
 
     keymap {
