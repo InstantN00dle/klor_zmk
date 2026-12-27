@@ -78,6 +78,6 @@
     };
 
     chosen {
-        zmk,physical-layout = &physical_layout0;
+        zmk,physical-layout = &klor_physical_layout;
     };
 };
