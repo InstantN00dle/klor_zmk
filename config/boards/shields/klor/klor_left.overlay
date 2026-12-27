@@ -5,6 +5,7 @@
  */
 
 #include "klor.dtsi"
+#include "klor_layouts.dtsi"
 
 &kscan0 {
 	col-gpios
