@@ -24,7 +24,7 @@
     physical_layouts {
         compatible = "zmk,physical-layouts";
 
-    klor_physical_layout: klor_physical_layout {
+    physical_layout0: physical_layout_0 {
         compatible = "zmk,physical-layout";
         display-name = "KLOR-Polydactyl";
         transform = <&default_transform>;
@@ -80,8 +80,8 @@
                 ;
         };
     };
-    
+
     chosen {
-        zmk,physical-layout = &klor_physical_layout;
+        zmk,physical-layout = &physical_layout0;
     };
 };
