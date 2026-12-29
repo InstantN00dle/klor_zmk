@@ -187,6 +187,8 @@
                 &trans  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &trans  &tog 4  &trans  &trans    &trans    &trans     &trans      &trans
                                                 &trans  &trans  &trans  &trans          &trans    &trans    &trans     &trans
             >;
+            
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>, <&inc_dec_kp RIGHT LEFT>;
         };
     };
 };
