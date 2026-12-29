@@ -22,15 +22,15 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             label = "NEW_MACRO";
-            wait-ms = <3>;
-            bindings = <&kp LCTRL>, <&kp LEFT_ALT>, <&kp F4>;
+            wait-ms = <5>;
+            tap-ms = <5>;
+            bindings = <&macro_press>, <&kp LCTRL>, <&kp LALT>, <&kp F4>, <&macro_wait_time 12>, <&macro_release>, <&kp LCTRL>, <&kp LALT>, <&kp F4>;
         };
 
         Ctrl_Shft_Esc: Ctrl_Shft_Esc {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <3>;
-            bindings = <&kp LCTRL>, <&kp LSHFT>, <&kp ESC>;
+            bindings = <&kp LC(LS(ESC))>;
         };
 
         Win_L: Win_L {
@@ -77,18 +77,12 @@
 
         win_l {
             key-positions = <2 3 4>;
-            bindings = <&Win_L>;
+            bindings = <&kp LG(L)>;
         };
 
         win_tab {
             key-positions = <25 26>;
-            bindings = <&Win_Tab>;
-        };
-
-        win {
-            timeout-ms = <30>;
-            key-positions = <13 14>;
-            bindings = <&kp LGUI>;
+            bindings = <&kp LG(TAB)>;
         };
 
         win_dot {
@@ -97,8 +91,8 @@
         };
 
         win_d {
-            key-positions = <12 13 14>;
-            bindings = <&Win_D>;
+            key-positions = <13 14>;
+            bindings = <&kp LG(D)>;
         };
     };
 
