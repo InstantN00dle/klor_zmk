@@ -19,13 +19,13 @@
         C_VOLUME: C_VOLUME {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&kp C_VOL_DN>, <&kp C_VOL_UP>;
+            bindings = <&kp C_VOL_UP>, <&kp C_VOL_DN>;
         };
 
         K_VOLUME: K_VOLUME {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&kp K_VOL_DN>, <&kp K_VOL_UP>;
+            bindings = <&kp K_VOL_UP>, <&kp K_VOL_DN>;
         };
 
         L_R_Navigation: L_R_Navigation {
@@ -58,12 +58,6 @@
             flavor = "tap-preferred";
             tapping-term-ms = <150>;
             bindings = <&Comma_Space>, <&kp>;
-        };
-
-        MOUSE_SCRL: MOUSE_SCRL {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
         };
     };
 
@@ -148,7 +142,7 @@
                                                                &trans         &trans         &trans  &trans           &mo 3    &trans   &trans   &trans
             >;
 
-            sensor-bindings = <&MOUSE_SCRL &U_D_Navigation>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &U_D_Navigation>;
         };
 
         numbers {
